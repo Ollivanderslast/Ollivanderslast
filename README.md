@@ -20,7 +20,7 @@
 <div align= "center">
 My most frequent sat in ponies !
 <div align= "center">
-All ponies have @ollivanderslast linked or @romulune linked.
+All ponies have @Ollivanderslast linked or @Romulune linked, thank you!
 <div align= "center">
 <img width="200" alt="Neville Longbottom" src="https://imgup.uk/i/LVFvZyk1mWyC.gif" alt="Image" >
 <img width="150" alt="Noelle Holiday" src="https://imgup.uk/i/3ze90fhcjaDO.gif" alt="Image" />
