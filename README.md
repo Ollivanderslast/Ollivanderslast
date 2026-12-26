@@ -25,7 +25,6 @@ All ponies have @Ollivanderslast linked or @Romulune linked, thank you!
 <img width="200" alt="Neville Longbottom" src="https://imgup.uk/i/LVFvZyk1mWyC.gif" alt="Image" >
 <img width="150" alt="Noelle Holiday" src="https://imgup.uk/i/3ze90fhcjaDO.gif" alt="Image" />
 <img width="100" alt="Jason Voorhees" src="https://imgup.uk/i/ZsrMQKmLLLEq.gif" alt="Image">
-<img width="130" alt="Delirious" src="https://imgup.uk/i/1YNBCwM63w7K.gif" alt="Image">
 </details> 
 
 
